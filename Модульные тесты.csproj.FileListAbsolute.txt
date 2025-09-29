@@ -1,0 +1,32 @@
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\ru\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\ru\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.resources.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\ru\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.resources.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\ru\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Microsoft.TestPlatform.AdapterUtilities.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Модульные тесты.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Модульные тесты.pdb
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Microsoft.Azure.Management.Sql.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Microsoft.Data.Tools.Schema.Sql.UnitTestingAdapter.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\WindowsFormsApp1.exe
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Hyak.Common.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Microsoft.Azure.Common.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Microsoft.Data.Tools.Schema.Sql.UnitTesting.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\WindowsFormsApp1.pdb
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\WindowsFormsApp1.exe.config
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\ru\Microsoft.Data.Tools.Schema.Sql.UnitTesting.resources.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\bin\Debug\ru\Microsoft.VisualStudio.QualityTools.UnitTestFramework.resources.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\obj\Debug\Модульные тесты.csproj.AssemblyReference.cache
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\obj\Debug\Модульные тесты.csproj.CoreCompileInputs.cache
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\obj\Debug\________.79CFABB5.Up2Date
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\obj\Debug\Модульные тесты.dll
+H:\Практика\Лаба 456\WindowsFormsApp1\Модульные тесты\obj\Debug\Модульные тесты.pdb

@@ -1,0 +1,16 @@
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.LoginForm.resources
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.LoginHistoryForm.resources
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.MainForm.resources
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.DataGridViewForm.resources
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ProductEditForm.resources
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CreateOrderForm.resources
+H:\Практика\Лаба 456\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.OrdersForm.resources
